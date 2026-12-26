@@ -1,0 +1,20 @@
+package com.maximiliano.sistema_agropecuario.ganaderia.dto;
+
+import com.maximiliano.sistema_agropecuario.ganaderia.enums.EstadoAnimal;
+import com.maximiliano.sistema_agropecuario.ganaderia.enums.Sexo;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+public record AnimalResponseDTO(
+        Long id,
+        String identificador,
+        String especie,
+        LocalDate fechaNacimiento,
+        Sexo sexo,
+        BigDecimal peso,
+        EstadoAnimal estadoAnimal,
+        RazaDTO raza,
+        PotreroDTO potrero
+) {
+}

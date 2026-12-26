@@ -1,0 +1,44 @@
+# Build y dependencias locales
+target/
+build/
+.cache/
+.m2/
+.mvn/wrapper/maven-wrapper.jar
+
+# Configuración privada
+.env
+.env.*
+!.env.example
+application-local.*
+application-private.*
+secrets.*
+credentials.json
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# Datos, respaldos y logs
+data/
+logs/
+*.log
+*.db
+*.mv.db
+*.trace.db
+*.sqlite*
+*.dump
+*.bak
+*.backup
+
+# IDE y sistema operativo
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+desktop.ini
